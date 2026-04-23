@@ -30,8 +30,8 @@ Apaixonado por criar interfaces modernas, intuitivas e com excelente experiênci
 
 ### 📫 Vamos nos conectar?
 
-- **LinkedIn**: [linkedin.com/in/seuusuario](https://linkedin.com/in/seuusuario)
-- **Email**: matheus@email.com
+- **LinkedIn**: www.linkedin.com/in/matheus-silva-45915434a
+- **Email**: monotoriokibador@gmail.com
 
 ---
 
